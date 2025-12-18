@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>flaschard study app</title>
+
+    <link rel="stylesheet" href="elisa.css">
+    
+</head>
+<body>
+
+    <h1>welcome to my flashcard study app</h1>
+
+    
+<div class="controls">
+    <button onclick="showAll()">Show All</button>
+    <button onclick="showMastered()">Mastered</button>
+    <button onclick="showUnmastered()">Unmastered</button>
+    <button onclick="submitAnswers()">Submit Answers</button> 
+</div>
+
+    <div class="cardcontainer">
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front">
+                 what does HTML stand for?
+                    <button class="master-btn" onclick="toggleMastered(event, this)">✓</button>
+                </div>
+                <div class="card-back">
+                    <P class="correct-answer" hidden> HyperText Markup Language</P>
+                    <input type="text" class="user-answer" placeholder="type your answer">
+                    <button class="check-btn">Check Answer</button>
+                    <p class="feedback"></p>
+                </div>
+           
+            
+            </div>
+        </div>
+    
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front">
+                what is difference between an tag and element?
+                    <button class="master-btn" onclick="toggleMastered(event, this)">✓</button>
+                </div>
+                <div class="card-back">
+
+                    <P class="correct-answer" hidden>  A tag is the opening or closing syntax, while an element includes the tag, content, and attributes.</P>
+                    <input type="text" class="user-answer" placeholder="type your answer">
+                    <button class="check-btn">Check Answer</button>
+                    <p class="feedback"></p>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front">
+                What is the purpose of the a tag in HTML?
+                    <button class="master-btn" onclick="toggleMastered(event, this)">✓</button>
+                </div>
+                <div class="card-back">
+
+                    <P class="correct-answer" hidden>  used to create hyperlinks that link one page to another or to a specific part of a page.</P>
+                    <input type="text" class="user-answer" placeholder="type your answer">
+                    <button class="check-btn">Check Answer</button>
+                    <p class="feedback"></p>
+                    
+                 </div>
+            </div>
+        </div>
+    
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front">
+                What does the p tag represent in HTML?
+                    <button class="master-btn" onclick="toggleMastered(event, this)">✓</button>
+                </div>
+                <div class="card-back">
+                    
+                    <P class="correct-answer" hidden>  p tag is use to input a paragraph in your page.</P>
+                    <input type="text" class="user-answer" placeholder="type your answer">
+                    <button class="check-btn">Check Answer</button>
+                    <p class="feedback"></p>
+
+                </div>
+            </div>
+        </div>
+    
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front">
+                What is the difference between div and span?
+                    <button class="master-btn" onclick="toggleMastered(event, this)">✓</button>
+                </div>
+                <div class="card-back">
+
+                    <P class="correct-answer" hidden>  div is a block-level container for grouping content, while spanis an inline container for text or other elements.</P>
+                    <input type="text" class="user-answer" placeholder="type your answer">
+                    <button class="check-btn">Check Answer</button>
+                    <p class="feedback"></p>
+                    </div>
+            </div>
+        </div>
+    
+        
+
+<script src="script.js"></script>
+    
+</body>
+</html>
